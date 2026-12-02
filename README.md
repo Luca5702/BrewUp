@@ -4,7 +4,7 @@
 
 ## 文档
 
-- [游戏设计文档 GDD v1.2](docs/GDD.md)
+- [游戏设计文档 GDD v1.3](docs/GDD.md)
 - [原始立项提案 v0](docs/proposal_v0.md)
 
 ## 技术栈
