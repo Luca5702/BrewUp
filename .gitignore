@@ -1,0 +1,12 @@
+# Godot 4+ cache & imports
+.godot/
+*.translation
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db

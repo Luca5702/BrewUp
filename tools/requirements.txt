@@ -1,0 +1,6 @@
+# BrewUp Asset Pipeline Python Dependencies (MIT / Apache-2.0 / BSD commercial-safe)
+pillow>=10.3.0
+numpy>=1.26.0
+scipy>=1.13.0
+rembg>=2.0.57
+onnxruntime>=1.18.0

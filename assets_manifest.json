@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "project": "BrewUp!",
+  "steam_ai_disclosure_note": "Assets marked ai_generated=true require Steam Content Survey Tier-1 (Pre-Generated AI Content) disclosure before store submission.",
+  "assets": {
+    "assets/icons/health_potion_ai.png": {
+      "category": "2d_icon_or_decal",
+      "tool": "tools/img_pipe.py:cutout(isnet-general-use)",
+      "source": "health_potion_raw_1796214299187.jpg",
+      "license": "Proprietary-AI-PreGenerated",
+      "ai_generated": true,
+      "sha256": "1f18042603d3a1d1190963b46c8334afe1f722c34ef6d0d5f8cf1cc2af7496f8",
+      "bytes": 53250,
+      "updated_at": "2026-12-02T12:30:46+00:00",
+      "params": {
+        "size": "256x256",
+        "padding": 14,
+        "outline_px": 4,
+        "alpha_erode": 1
+      }
+    },
+    "assets/cards/greedy_goblin.png": {
+      "category": "fate_card_art",
+      "tool": "tools/img_pipe.py:card",
+      "source": "card_greedy_goblin_1796214300242.jpg",
+      "license": "Proprietary-AI-PreGenerated",
+      "ai_generated": true,
+      "sha256": "b274b1d0961ec9f3a20e9a9ea6c015730722e29d7a481ea354b44fe9c50fd2ce",
+      "bytes": 829255,
+      "updated_at": "2026-12-02T12:30:47+00:00",
+      "params": {
+        "size": "512x768",
+        "radius": 28
+      }
+    },
+    "assets/audio/sfx/bottle_clink.wav": {
+      "category": "audio_sfx",
+      "tool": "tools/audio_pipe.py:process",
+      "source": "bottle_clink.wav",
+      "license": "CC0-Procedural",
+      "ai_generated": false,
+      "sha256": "32ee267a2895b0e41e863b78cbd5f691f2269e5debecad0a53d77ac5d95ade64",
+      "bytes": 20882,
+      "updated_at": "2026-12-02T12:30:54+00:00",
+      "params": {
+        "target_lufs": -16.0,
+        "duration_sec": 0.236,
+        "trimmed_silence": true
+      }
+    },
+    "assets/audio/sfx/cauldron_bubble.wav": {
+      "category": "audio_sfx",
+      "tool": "tools/audio_pipe.py:process",
+      "source": "cauldron_bubble.wav",
+      "license": "CC0-Procedural",
+      "ai_generated": false,
+      "sha256": "86c49218bf8320a0149f297bacfceccb9368ba94905205fcbc4efae394c4fe08",
+      "bytes": 42656,
+      "updated_at": "2026-12-02T12:30:54+00:00",
+      "params": {
+        "target_lufs": -16.0,
+        "duration_sec": 0.483,
+        "trimmed_silence": true
+      }
+    },
+    "assets/audio/sfx/coin_chime.wav": {
+      "category": "audio_sfx",
+      "tool": "tools/audio_pipe.py:process",
+      "source": "coin_chime.wav",
+      "license": "CC0-Procedural",
+      "ai_generated": false,
+      "sha256": "bb997ec8edeefe5496c32fc326206e01fe1d172f317bb14c8264a3e24508865c",
+      "bytes": 42180,
+      "updated_at": "2026-12-02T12:30:55+00:00",
+      "params": {
+        "target_lufs": -16.0,
+        "duration_sec": 0.477,
+        "trimmed_silence": true
+      }
+    },
+    "assets/audio/sfx/mortar_grind.wav": {
+      "category": "audio_sfx",
+      "tool": "tools/audio_pipe.py:process",
+      "source": "mortar_grind.wav",
+      "license": "CC0-Procedural",
+      "ai_generated": false,
+      "sha256": "971a50d6c02214b2b12df323b831fb5f75ae28a99ba5077258982caaac44ee08",
+      "bytes": 26882,
+      "updated_at": "2026-12-02T12:30:55+00:00",
+      "params": {
+        "target_lufs": -16.0,
+        "duration_sec": 0.304,
+        "trimmed_silence": true
+      }
+    },
+    "assets/audio/sfx/overbrew_warning.wav": {
+      "category": "audio_sfx",
+      "tool": "tools/audio_pipe.py:process",
+      "source": "overbrew_warning.wav",
+      "license": "CC0-Procedural",
+      "ai_generated": false,
+      "sha256": "72d0b2267d1ee958880fee0ce6f43efd5e06e1e6cbc0f163c64800be65593ea8",
+      "bytes": 36236,
+      "updated_at": "2026-12-02T12:30:55+00:00",
+      "params": {
+        "target_lufs": -16.0,
+        "duration_sec": 0.41,
+        "trimmed_silence": true
+      }
+    },
+    "assets/models/cauldron.glb": {
+      "category": "3d_model_glb",
+      "tool": "tools/mesh_pipe.py:normalize",
+      "source": "cauldron_raw.glb",
+      "license": "CC0-Procedural",
+      "ai_generated": false,
+      "sha256": "a997b9f1d0395272424252a7cbb790d5375d508f81c11ccfb0961b472cacc06a",
+      "bytes": 166920,
+      "updated_at": "2026-12-02T12:36:48+00:00",
+      "params": {
+        "tris_before": 9456,
+        "tris_after": 1594,
+        "footprint_limit_m": 0.88,
+        "godot_aabb_m": [
+          0.88,
+          0.768,
+          0.879
+        ],
+        "pivot": "bottom_center_0_0_0"
+      }
+    },
+    "assets/models/health_potion_3d.glb": {
+      "category": "3d_model_glb",
+      "tool": "tools/mesh_pipe.py:normalize",
+      "source": "health_potion_raw.glb",
+      "license": "CC0-Procedural",
+      "ai_generated": false,
+      "sha256": "6f1be54581daf1a8ecc37c419d6942d486f373f2af88397de6d3879101bf25c0",
+      "bytes": 29852,
+      "updated_at": "2026-12-02T12:36:50+00:00",
+      "params": {
+        "tris_before": 344,
+        "tris_after": 344,
+        "footprint_limit_m": 0.3,
+        "godot_aabb_m": [
+          0.283,
+          0.42,
+          0.298
+        ],
+        "pivot": "bottom_center_0_0_0"
+      }
+    },
+    "assets/icons/baked/cauldron_icon.png": {
+      "category": "2d_icon_or_decal",
+      "tool": "tools/img_pipe.py:cutout(passthrough)",
+      "source": "cauldron_icon.png",
+      "license": "CC0-Procedural-3D-Bake",
+      "ai_generated": false,
+      "sha256": "3be42be40daf90a6a85685117d6e37635f859267d0874f7bc108ef166b88142b",
+      "bytes": 31902,
+      "updated_at": "2026-12-02T12:36:53+00:00",
+      "params": {
+        "size": "256x256",
+        "padding": 14,
+        "outline_px": 4,
+        "alpha_erode": 1
+      }
+    },
+    "assets/icons/baked/health_potion_3d_icon.png": {
+      "category": "2d_icon_or_decal",
+      "tool": "tools/img_pipe.py:cutout(passthrough)",
+      "source": "health_potion_3d_icon.png",
+      "license": "CC0-Procedural-3D-Bake",
+      "ai_generated": false,
+      "sha256": "da06d98ef0828ec06cb27201860b9f7510fe0a09a13f2a960b9c66911df849eb",
+      "bytes": 21807,
+      "updated_at": "2026-12-02T12:36:53+00:00",
+      "params": {
+        "size": "256x256",
+        "padding": 14,
+        "outline_px": 4,
+        "alpha_erode": 1
+      }
+    }
+  }
+}
