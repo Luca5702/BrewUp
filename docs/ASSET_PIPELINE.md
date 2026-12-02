@@ -6,9 +6,9 @@
 
 ---
 
-## 1. 架构分工：Colab 重算力生成 + 仓库脚本确定性入库
+## 1. 架构分工：Agent 自动调度 Colab CLI 重算力 + 本地管线确定性入库
 
-- **云端重算力层（Google Colab GPU）**：通过 `notebooks/brewup_colab_foundry.ipynb` 挂载 Google Drive，在 L4 / A100 GPU 上运行 `BiRefNet` 高精度抠图、`Microsoft TRELLIS`（MIT 协议）图生 3D 低模、Gemini API 批量设定图生成，以及 `ACE-Step 1.5` + `Demucs` 动态音乐分轨。
+- **云端重算力层（由 Agent 通过官方 `google-colab-cli` 自动按需租用与释放）**：无需手动打开浏览器操作 Notebook。当需要生成新的 3D 设备低模或动态分层音乐时，Agent 直接在终端调用 `colab new -s brewup --gpu L4` → `colab upload` → `colab exec -f tools/colab_workers/...` → `colab download` → `colab stop -s brewup`（用完立即释放，避免空烧计算单元）。仓库仍保留 `notebooks/brewup_colab_foundry.ipynb` 供人工调试备查。
 - **本地/仓库标准化层（`tools/` + `addons/`）**：对任何生成或下载的原始素材执行确定性清洗，自动更新根目录的 `assets_manifest.json` 商用协议与 AI 披露台账。
 
 ---
