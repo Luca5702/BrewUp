@@ -4,5 +4,10 @@
 
 ## 文档
 
-- [游戏设计文档 GDD v1.0](docs/GDD.md)
+- [游戏设计文档 GDD v1.1](docs/GDD.md)
 - [原始立项提案 v0](docs/proposal_v0.md)
+
+## 技术栈
+
+- 引擎：Godot 4（4.7.2 起步，4.8 正式版发布后升级并锁定）
+- 平台：PC（Steam）首发
